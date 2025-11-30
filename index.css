@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+    
+    background-color: hsl(212, 45%, 89%);
+    
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    min-height: 100vh;       
+    margin: 0;        
+}
+.qr{
+    padding: 17px;
+    width: 288px;
+    height: 288px;
+    border-radius: 17px;
+    text-align: center;
+    
+    
+}
+.text{
+    
+    width: 320px;
+    height: 500px;
+    
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 17px;
+    
+    
+}
+.QR{
+    font-family: "Outfit", sans-serif;
+    
+    color: hsl(216, 15%, 48%);
+    font-size: 17px;
+}
+.skill{
+    font-family: "Outfit", sans-serif;
+    font-weight: bold;
+    color: hsl(218, 44%, 22%);
+    font-size: 22px;
+    margin: 12px;
+}
+@media (min-width: 375px) and (max-width: 479px) {
+    body{
+        width: 375px;
+        overflow: hidden;
+    }
+}
